@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Where Games Are Set, and Where They Are Made: Real Places in Video Games from Wikidata and English Wikipedia"
+type: dataset
+authors:
+  - family-names: Hotham
+    given-names: Tristan
+    orcid: "https://orcid.org/0000-0003-4931-9349"
+    affiliation: "Independent researcher"
+doi: "10.5281/zenodo.23735822"
+url: "https://maps.tristanhotham.com/games-on-the-map/"
+repository-code: "https://github.com/Tristan-Hotham/games-on-the-map"
+license: CC-BY-SA-4.0
+keywords:
+  - "video games"
+  - "setting"
+  - "game development"
+  - "cultural geography"
+  - "Wikidata"
+  - "Wikipedia categories"
+  - "geocoding"
+  - "data visualisation"
+  - "outer space"
+  - "maps"
